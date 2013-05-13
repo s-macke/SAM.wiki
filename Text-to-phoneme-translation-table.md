@@ -1,3 +1,5 @@
+TODO: put this into a table
+
 
 " (A.)",	"EH4Y. ",
 "(A) ",		"AH",
