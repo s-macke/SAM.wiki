@@ -1,1 +1,1 @@
-Welcome to the SAM wiki!
+* [[Phonetic Alphabet]]
