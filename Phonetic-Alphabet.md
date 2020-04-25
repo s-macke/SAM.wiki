@@ -15,18 +15,18 @@ PHONETIC ALPHABET FOR SAM
     ER           bird                      G        again
     AX           gall(o)n                  J        judge
     IX           dig(i)t                   Z        zoo
-                                       ZH       plea(s)ure
-    DIPHTHONGS                          V        seven
+                                           ZH       plea(s)ure
+    DIPHTHONGS                             V        seven
     EY           m(a)de                    DH       (th)en
     AY           h(igh)
     OY           boy
     AW           h(ow)                     UNVOICED CONSONANTS
     OW           slow                      S         Sam
-    UW           crew                      Sh        fish
-                                       F         fish
-                                       TH        thin
-    SPECIAL PHONEMES                      P         poke
+    UW           crew                      SH        fish
+                                           F         fish
+                                           TH        thin
+    SPECIAL PHONEMES                       P         poke
     UL           sett(le) (=AXL)           T         talk
-    UM           astron(omy) (=AXM)        K         cake
+    UM           astron(om)y (=AXM)        K         cake
     UN           functi(on) (=AXN)         CH        speech
     Q            kitt-en (glottal stop)    /H        a(h)ead
